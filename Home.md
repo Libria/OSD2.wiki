@@ -3,6 +3,8 @@ Simple Tetris
 Pygame으로 Tetris 만들기
 
 
+<img src="http://i64.tinypic.com/amphq8.png" height = "400" width = "200">
+
 
 메뉴얼 :
     방향키 UP : 블럭을 회전한다.

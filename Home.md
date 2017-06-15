@@ -14,7 +14,7 @@
 > - SPACE BAR : 블럭이 바로 끝까지 떨어지도록 한다.<br></br>
 > <br></br><br></br>
 > ### 추가 구현된 기능 : <br></br>
-> - X<br></br>
+> - Background Music - Rolling Sky?<br></br>
 <br></br><br></br>
 > ### 알고리즘(함수) 소개 : <br></br>
 > <br></br>
